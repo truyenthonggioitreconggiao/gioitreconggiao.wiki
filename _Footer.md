@@ -1,0 +1,1 @@
+![Đại Hội Giới Trẻ](https://scontent-sjc2-1.xx.fbcdn.net/v/t1.0-9/fr/cp0/e15/q65/13754667_1754072051474385_7288460194988585095_n.jpg?efg=eyJpIjoidCJ9&oh=6ddb8a5bafad4177fd0cc20515558f56&oe=587ACE5C)
